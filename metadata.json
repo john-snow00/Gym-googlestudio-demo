@@ -1,0 +1,5 @@
+{
+  "name": "GymPro Manager",
+  "description": "An application to simplify gym membership and monthly fee management for small and medium gyms. It helps gym owners easily track customers, manage payments, and view key metrics.",
+  "requestFramePermissions": []
+}
